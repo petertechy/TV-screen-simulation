@@ -1,0 +1,56 @@
+ body {
+      background: #0016a7; /* Deep blue background */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      transition: opacity 2s ease; /* Smooth fade effect */
+    }
+
+    .circle {
+      position: relative;
+      width: 200px;
+      height: 200px;
+    }
+
+    .circle svg {
+      transform: rotate(-90deg);
+    }
+
+    .circle svg circle {
+      fill: none;
+      stroke-width: 12;
+      stroke-linecap: round;
+    }
+
+    .circle svg .bg {
+      stroke: #444b6e;
+    }
+
+    .circle svg .progress {
+      stroke: #00aaff;
+      stroke-dasharray: 565;
+      stroke-dashoffset: 0;
+      transition: stroke-dashoffset 1s linear;
+    }
+
+    .content {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    .content .number {
+      font-size: 2.5em;
+      font-weight: bold;
+    }
+
+    .content .icon {
+      margin-top: 10px;
+      font-size: 2em;
+    }
